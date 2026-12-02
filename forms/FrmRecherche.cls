@@ -272,7 +272,7 @@ Private Sub CmdValider_Click()
 
    On Error GoTo Err_CmdValider_Click
 
-   Select Case TbsRecherche.SelectedItem.Index
+   Select Case TbsRecherche.Value + 1
       Case 1
 
          GStrSocietesFiltre = vbNullString
@@ -438,7 +438,7 @@ Private Sub CmdValider_Click()
 
          Set RsPersonnelsVilles = CurrentDb.OpenRecordset("SelPersonnelsVilles")
 
-         GStrPersonnelsFiltre = "ConNum In (SELECT SelPersonnelsVilles.ConNum FROM SelPersonnelsVilles WHERE "
+         GStrPersonnelsFiltre = "PerNum In (SELECT SelPersonnelsVilles.PerNum FROM SelPersonnelsVilles WHERE "
 
          Select Case CadTypeRecherche
             Case 1

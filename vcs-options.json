@@ -7,7 +7,7 @@
     "ExportFolder": "D:\\MES_SOURCES\\GITHUB\\%dbname%",
     "UseFastSave": true,
     "SplitLayoutFromVBA": true,
-    "ExportFormatVersion": "5.0.0",
+    "ExportFormatVersion": "5.1.0",
     "RunBeforeExport": "",
     "RunAfterExport": "",
     "SanitizeLevel": 2,

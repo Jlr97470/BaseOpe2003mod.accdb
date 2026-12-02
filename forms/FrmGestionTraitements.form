@@ -276,9 +276,6 @@ Begin Form
                     OLEClass ="ProgCtrl"
                     Class ="MSComctlLib.ProgCtrl.2"
 
-                    LayoutCachedTop =1644
-                    LayoutCachedWidth =6810
-                    LayoutCachedHeight =1914
                 End
             End
         End

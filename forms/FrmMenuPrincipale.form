@@ -155,8 +155,8 @@ Begin Form
             BorderLineStyle =0
         End
         Begin Tab
-            Width =5103
-            Height =3402
+            Width =5100
+            Height =3420
             FontSize =11
             FontName ="Calibri Light"
             ThemeFontIndex =0
@@ -355,16 +355,12 @@ Begin Form
                     OverlapFlags =93
                     Left =165
                     Top =2595
-                    Width =8175
-                    Height =2970
+                    Width =8160
+                    Height =3000
                     TabIndex =6
                     Name ="TbsMenu"
                     OnChange ="[Event Procedure]"
 
-                    LayoutCachedLeft =165
-                    LayoutCachedTop =2595
-                    LayoutCachedWidth =8340
-                    LayoutCachedHeight =5565
                     Begin
                         Begin Page
                             OverlapFlags =87
@@ -373,10 +369,6 @@ Begin Form
                             Width =7905
                             Height =2355
                             Name ="Saisie"
-                            LayoutCachedLeft =300
-                            LayoutCachedTop =3075
-                            LayoutCachedWidth =8205
-                            LayoutCachedHeight =5430
                         End
                         Begin Page
                             OverlapFlags =215
@@ -385,10 +377,6 @@ Begin Form
                             Width =7905
                             Height =2355
                             Name ="Listes"
-                            LayoutCachedLeft =300
-                            LayoutCachedTop =3075
-                            LayoutCachedWidth =8205
-                            LayoutCachedHeight =5430
                         End
                         Begin Page
                             OverlapFlags =215
@@ -397,10 +385,6 @@ Begin Form
                             Width =7905
                             Height =2355
                             Name ="Fiches"
-                            LayoutCachedLeft =300
-                            LayoutCachedTop =3075
-                            LayoutCachedWidth =8205
-                            LayoutCachedHeight =5430
                         End
                         Begin Page
                             OverlapFlags =215
@@ -409,10 +393,6 @@ Begin Form
                             Width =7905
                             Height =2355
                             Name ="Recherche"
-                            LayoutCachedLeft =300
-                            LayoutCachedTop =3075
-                            LayoutCachedWidth =8205
-                            LayoutCachedHeight =5430
                         End
                         Begin Page
                             OverlapFlags =215
@@ -421,10 +401,6 @@ Begin Form
                             Width =7905
                             Height =2355
                             Name ="Mialing"
-                            LayoutCachedLeft =300
-                            LayoutCachedTop =3075
-                            LayoutCachedWidth =8205
-                            LayoutCachedHeight =5430
                         End
                         Begin Page
                             OverlapFlags =215
@@ -433,10 +409,6 @@ Begin Form
                             Width =7905
                             Height =2355
                             Name ="Fusion"
-                            LayoutCachedLeft =300
-                            LayoutCachedTop =3075
-                            LayoutCachedWidth =8205
-                            LayoutCachedHeight =5430
                         End
                         Begin Page
                             OverlapFlags =215
@@ -445,10 +417,6 @@ Begin Form
                             Width =7905
                             Height =2355
                             Name ="Gestion"
-                            LayoutCachedLeft =300
-                            LayoutCachedTop =3075
-                            LayoutCachedWidth =8205
-                            LayoutCachedHeight =5430
                         End
                     End
                 End

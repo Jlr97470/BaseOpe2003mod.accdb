@@ -12,6 +12,10 @@
       "Value": true,
       "Type": 1
     },
+    "AllowDatasheetSchema": {
+      "Value": true,
+      "Type": 1
+    },
     "AllowFullMenus": {
       "Value": true,
       "Type": 1
@@ -32,12 +36,8 @@
       "Value": 0,
       "Type": 4
     },
-    "AppIcon": {
-      "Value": "rel:DATA\\ICONES\\LOGO.ICO",
-      "Type": 10
-    },
     "AppTitle": {
-      "Value": "CHANEL 2003 (FRONTALE)",
+      "Value": "BASE OP (FRONTALE)",
       "Type": 10
     },
     "Auto Compact": {
@@ -56,9 +56,25 @@
       "Value": "",
       "Type": 12
     },
+    "Continuous Form Record Navigation Keys": {
+      "Value": 0,
+      "Type": 4
+    },
+    "Default Zoom Level": {
+      "Value": 100,
+      "Type": 4
+    },
     "DesignMasterID": {
       "Value": "",
       "Type": 15
+    },
+    "DesignWithData": {
+      "Value": true,
+      "Type": 1
+    },
+    "Disable Zoom": {
+      "Value": 0,
+      "Type": 4
     },
     "Four-Digit Year Formatting": {
       "Value": 1,
@@ -96,8 +112,16 @@
       "Value": 422,
       "Type": 4
     },
+    "Option to enable Monaco SQL Editor": {
+      "Value": 1,
+      "Type": 4
+    },
     "Perform Name AutoCorrect": {
       "Value": 0,
+      "Type": 4
+    },
+    "Picture Property Storage Format": {
+      "Value": 1,
       "Type": 4
     },
     "ProjVer": {
@@ -148,6 +172,10 @@
       "Value": 1000,
       "Type": 4
     },
+    "ShowDocumentTabs": {
+      "Value": true,
+      "Type": 1
+    },
     "StartUpShowDBWindow": {
       "Value": false,
       "Type": 1
@@ -172,6 +200,14 @@
       "Value": true,
       "Type": 1
     },
+    "Use BigInt for linking and importing data": {
+      "Value": 0,
+      "Type": 4
+    },
+    "Use DateTime2 for linking and importing data": {
+      "Value": 0,
+      "Type": 4
+    },
     "Use Default Connection File": {
       "Value": 0,
       "Type": 4
@@ -183,6 +219,10 @@
     "UseAppIconForFrmRpt": {
       "Value": true,
       "Type": 1
+    },
+    "UseMDIMode": {
+      "Value": 1,
+      "Type": 2
     },
     "Version": {
       "Value": "12.0",

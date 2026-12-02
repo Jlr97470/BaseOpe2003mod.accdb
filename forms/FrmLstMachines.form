@@ -145,8 +145,8 @@ Begin Form
         End
         Begin Tab
             BackStyle =0
-            Width =5103
-            Height =3402
+            Width =5100
+            Height =3420
             BorderLineStyle =0
         End
         Begin FormHeader

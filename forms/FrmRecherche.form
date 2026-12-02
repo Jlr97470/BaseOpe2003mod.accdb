@@ -75,8 +75,8 @@ Begin Form
             Height =2835
         End
         Begin Tab
-            Width =5103
-            Height =3402
+            Width =5100
+            Height =3420
             BorderLineStyle =0
         End
         Begin Page
@@ -88,7 +88,6 @@ Begin Form
             SpecialEffect =1
             Height =3968
             Name ="Détail"
-            OnClick ="[Event Procedure]"
             Begin
                 Begin CommandButton
                     Cancel = NotDefault
@@ -431,13 +430,11 @@ Begin Form
                 End
                 Begin Tab
                     OverlapFlags =85
-                    Width =6810
-                    Height =544
+                    Width =6840
+                    Height =540
                     Name ="TbsRecherche"
                     OnChange ="[Event Procedure]"
 
-                    LayoutCachedWidth =6810
-                    LayoutCachedHeight =544
                     Begin
                         Begin Page
                             OverlapFlags =85
@@ -446,10 +443,6 @@ Begin Form
                             Width =6540
                             Height =0
                             Name ="Sociétés"
-                            LayoutCachedLeft =135
-                            LayoutCachedTop =409
-                            LayoutCachedWidth =6675
-                            LayoutCachedHeight =409
                         End
                         Begin Page
                             OverlapFlags =85
@@ -458,10 +451,6 @@ Begin Form
                             Width =6540
                             Height =0
                             Name ="Personnels"
-                            LayoutCachedLeft =135
-                            LayoutCachedTop =409
-                            LayoutCachedWidth =6675
-                            LayoutCachedHeight =409
                         End
                     End
                 End

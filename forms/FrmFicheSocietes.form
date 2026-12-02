@@ -171,8 +171,8 @@ Begin Form
         End
         Begin Tab
             BackStyle =0
-            Width =5103
-            Height =3402
+            Width =5100
+            Height =3420
             FontWeight =700
             FontName ="Arial"
             BorderLineStyle =0
@@ -461,8 +461,8 @@ Begin Form
                     Style =1
                     Left =75
                     Top =3120
-                    Width =9030
-                    Height =1815
+                    Width =9000
+                    Height =1800
                     FontWeight =500
                     TabIndex =22
                     Name ="OgtFicheSocietesDetails"
