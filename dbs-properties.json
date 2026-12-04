@@ -145,7 +145,7 @@
       "Type": 4
     },
     "Show Navigation Pane Search Bar": {
-      "Value": 0,
+      "Value": 1,
       "Type": 4
     },
     "Show Values in Indexed": {
